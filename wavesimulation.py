@@ -24,7 +24,7 @@ c = np.where(x < 0.5, c1, c2)
 
 # 3) STABILITY CONDITION
 
-dt = 0.5 * dx / np.max(c)   # Safer time step
+dt = 0.5 * dx / np.max(c)  
 Nt = int(T_total / dt)
 
 print(f"dx = {dx:.6f}")
